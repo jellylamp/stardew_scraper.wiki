@@ -2,7 +2,7 @@ Welcome to the stardew_scraper wiki!  Here I will keep track of features I would
 
 - [X] Villager Birthdays
 - [X] Villager Loves
-- [ ] Villager Likes
+- [X] Villager Likes (Could be improved)
 - [ ] Villager Dislikes
 - [ ] Universal Loves (in progress)
 - [ ] Universal Likes
